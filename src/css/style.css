@@ -103,6 +103,11 @@ textarea::placeholder {
     flex-direction: column;
   }
 
+  .selector-group,
+  .editor-group {
+    width: 100%;
+  }
+
   .arrow {
     align-self: center;
     padding: 0;
