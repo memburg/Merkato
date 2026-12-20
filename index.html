@@ -7,27 +7,41 @@
     <link rel="stylesheet" href="src/css/style.css"/>
   </head>
   <body>
-    <nav>
-      <img src="src/assets/logo.svg" width="30" height="30" alt="Merkato logo"/>Merkato
-    </nav>
+    <header>
+      <img src="src/assets/logo.svg" width="30" height="30" alt=""/>
+      <h1>Merkato</h1>
+    </header>
     <main>
       <div class="selectors">
-        <select id="source-option">
-          <option value="Esperanto" selected>Esperanto</option>
-          <option value="Cyrillic">Cyrillic</option>
-          <option value="Georgian">Georgian</option>
-          <option value="X">X System</option>
-        </select>
-        <select id="result-option">
-          <option value="Esperanto">Esperanto</option>
-          <option value="Cyrillic" selected>Cyrillic</option>
-          <option value="Georgian">Georgian</option>
-          <option value="X">X System</option>
-        </select>
+        <div class="selector-group">
+          <label for="source-option">From</label>
+          <select id="source-option">
+            <option value="Esperanto" selected>Esperanto</option>
+            <option value="Cyrillic">Cyrillic</option>
+            <option value="Georgian">Georgian</option>
+            <option value="X">X System</option>
+          </select>
+        </div>
+        <span class="arrow" aria-hidden="true">&#x2192;</span>
+        <div class="selector-group">
+          <label for="result-option">To</label>
+          <select id="result-option">
+            <option value="Esperanto">Esperanto</option>
+            <option value="Cyrillic" selected>Cyrillic</option>
+            <option value="Georgian">Georgian</option>
+            <option value="X">X System</option>
+          </select>
+        </div>
       </div>
       <div class="editors">
-        <textarea spellcheck="false" id="source"></textarea>
-        <textarea readonly id="result">Jot something down</textarea>
+        <div class="editor-group">
+          <label for="source">Input text</label>
+          <textarea spellcheck="false" id="source" placeholder="Type or paste text here..."></textarea>
+        </div>
+        <div class="editor-group">
+          <label for="result">Converted text</label>
+          <textarea readonly id="result" aria-live="polite" aria-atomic="true">Jot something down</textarea>
+        </div>
       </div>
     </main>
     <script src="src/app.js"></script>
