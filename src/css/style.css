@@ -37,7 +37,8 @@ h1 {
 
 .selector-group,
 .editor-group {
-  flex: 1;
+  flex: 1 1 0;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
@@ -48,6 +49,7 @@ h1 {
   color: #666;
   padding-bottom: 0.5rem;
   user-select: none;
+  flex: 0 0 auto;
 }
 
 label {
