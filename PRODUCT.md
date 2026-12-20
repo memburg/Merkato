@@ -1,25 +1,45 @@
-# Merkato - Product Context
+# Product
 
-## Product Truth
+<!-- impeccable:product-schema 1 -->
 
-Merkato is a multi-alphabet Esperanto converter that serves both linguistic researchers studying script systems and Esperanto speakers who work across writing systems. The tool solves the problem of real-time bidirectional conversion between Esperanto and its alternative alphabets (Cyrillic, Georgian, X-system) without submit buttons or page reloads—conversions happen instantly as the user types.
+## Platform
 
-**Primary use case:** Linguistic and technical tool for script research, with real-time bidirectional conversion as the key differentiator.
+web
 
-**Audience:** Serves both technical users interested in linguistics and non-technical Esperanto community members of varying technical comfort levels.
+## Users
 
-**Supported scripts:** All four alphabets (Esperanto, Cyrillic, Georgian, X-system) are equally important, with full conversion support between any pair.
+Esperanto community members converting their own writing or reading text in an unfamiliar script, in everyday use. Secondary audience: linguistic and technical users interested in script systems, for whom conversion is an analytical step.
 
-**Success metric:** Repeat usage by the Esperanto community—the tool earns bookmark status and becomes part of regular reading and writing practice.
+## Product Purpose
 
-## Mode
+Real-time bidirectional conversion between Esperanto and three alternative writing systems (Cyrillic, Georgian, X-system). No submit buttons, no page reloads — conversion happens as the user types. Success is repeat usage by the Esperanto community: the tool earns bookmark status and becomes part of regular reading and writing practice.
 
-**Operate** — The visitor completes a task (script conversion). Scanability, consistency, and real usage scene lead.
+## Positioning
 
-## Surface
+Instant, lossless conversion between any pair of the four supported scripts, in one page with no accounts. All four alphabets are equally supported with full conversion between any pair.
 
-**Web tool** — Single-page application for instant multi-alphabet Esperanto conversion.
+## Operating Context
 
-## Incumbent Implementation
+Single-page web tool used inline while writing or reading Esperanto. Users type or paste into the source pane and read the converted result in the destination pane. No workflow beyond selecting a script pair and typing.
 
-Current state: Clean, minimal interface with two text areas and dropdown selectors. No unnecessary features, no accounts, no ads. Users can select source and target alphabets, type or paste text, and see instant conversion results.
+## Capabilities and Constraints
+
+- Confirmed: real-time conversion on input, four scripts (Esperanto, Cyrillic, Georgian, X-system), full pairwise conversion, source and target selectable independently.
+- Confirmed constraint: must stay a static, dependency-free page — no accounts, no ads, no build-time framework, hostable anywhere. Build compiles CoffeeScript (`src/app.coffee` → `src/app.js`); the shipped page runs plain JS.
+- Undecided: UI language and localization. The interface is currently English only.
+- Undecided: accuracy expectations for Georgian input, which currently maps only lowercase letters back to Esperanto.
+
+## Brand Commitments
+
+Name is Merkato. Logo asset at `src/assets/logo.svg`. No confirmed voice, tone, or personality constraints.
+
+## Evidence on Hand
+
+Live implementation at `index.html` and `src/app.coffee`. No real user research, testimonials, analytics, or usage data. Absences noted so future work does not fabricate them.
+
+## Product Principles
+
+- Conversion is instant: nothing interrupts the user's typing.
+- Every script is a first-class target, not an afterthought.
+- The page stays static and dependency-free forever.
+- Earn the bookmark: usefulness in everyday writing is the measure, not novelty.
