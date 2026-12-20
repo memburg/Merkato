@@ -2,9 +2,13 @@
   "name": "universala",
   "version": "1.0.0",
   "description": "A multi-alphabet esperanto converter",
-  "main": "app.js",
+  "main": "src/app.js",
   "scripts": {
+    "build": "coffeescript -c -o src src/app.coffee",
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "coffeescript": "^2.7.1"
   },
   "keywords": [
     "esperanto",
