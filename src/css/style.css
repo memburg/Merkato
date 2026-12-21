@@ -217,11 +217,7 @@ textarea::placeholder {
   }
 
   .arrow {
-    transform: rotate(90deg);
-    padding: 8px 0;
-    background: var(--black);
-    color: var(--yellow);
-    font-size: 1.5rem;
+    display: none;
   }
 
   .editors {
