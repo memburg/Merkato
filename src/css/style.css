@@ -208,14 +208,6 @@ textarea::placeholder {
     border-bottom: 3px solid var(--black);
   }
 
-  .selector-group:first-child {
-    border-bottom: 3px solid var(--black);
-  }
-
-  .selector-group:last-child {
-    border-bottom: none;
-  }
-
   .arrow {
     display: none;
   }
