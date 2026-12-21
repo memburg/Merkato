@@ -204,7 +204,7 @@ textarea::placeholder {
   }
 
   .selector-group {
-    border-right: none;
+    border: 3px solid var(--black);
     border-bottom: 3px solid var(--black);
   }
 
