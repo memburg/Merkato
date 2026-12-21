@@ -8,10 +8,18 @@
   </head>
   <body>
     <header>
-      <img src="src/assets/logo.svg" width="30" height="30" alt=""/>
-      <h1>Merkato</h1>
+      <div class="header-inner">
+        <img src="src/assets/logo.svg" width="40" height="40" alt=""/>
+        <div class="brand-copy">
+          <h1>Merkato</h1>
+          <p class="tagline">Esperanto multi-alphabet converter</p>
+        </div>
+      </div>
     </header>
     <main>
+      <noscript>
+        <p class="noscript-note">Merkato needs JavaScript to convert text. Enable JavaScript in your browser and reload the page.</p>
+      </noscript>
       <div class="selectors">
         <div class="selector-group">
           <label for="source-option">From</label>
@@ -19,30 +27,48 @@
             <option value="Esperanto" selected>Esperanto</option>
             <option value="Cyrillic">Cyrillic</option>
             <option value="Georgian">Georgian</option>
-            <option value="X">X System</option>
+            <option value="X">X-system</option>
           </select>
         </div>
-        <span class="arrow" aria-hidden="true">&#x2192;</span>
+        <button type="button" class="swap" id="swap" aria-label="Swap From and To">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M5 10h18m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M23 18H5m0 0 5 5m-5-5 5-5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
         <div class="selector-group">
           <label for="result-option">To</label>
           <select id="result-option">
             <option value="Esperanto">Esperanto</option>
             <option value="Cyrillic" selected>Cyrillic</option>
             <option value="Georgian">Georgian</option>
-            <option value="X">X System</option>
+            <option value="X">X-system</option>
           </select>
         </div>
       </div>
       <div class="editors">
         <div class="editor-group">
-          <label for="source">Input text</label>
-          <textarea spellcheck="false" id="source" placeholder="Type or paste text here..."></textarea>
+          <div class="editor-head">
+            <label for="source">Input text</label>
+            <button type="button" class="tool-btn" id="clear">Clear</button>
+          </div>
+          <div class="textarea-wrap">
+            <textarea spellcheck="false" id="source" autofocus placeholder="Type or paste text here..." lang="eo" dir="auto"></textarea>
+            <div class="highlight-layer" id="source-highlight" aria-hidden="true"></div>
+          </div>
         </div>
-        <div class="editor-group">
-          <label for="result">Converted text</label>
-          <textarea readonly id="result" aria-live="polite" aria-atomic="true" placeholder="Jot something down"></textarea>
+        <div class="editor-group editor-group--output">
+          <div class="editor-head">
+            <label for="result">Converted text</label>
+            <button type="button" class="tool-btn" id="copy">Copy</button>
+          </div>
+          <div class="textarea-wrap">
+            <textarea readonly id="result" placeholder="Converted text appears here" lang="und-Cyrl" dir="auto"></textarea>
+            <div class="highlight-layer" id="result-highlight" aria-hidden="true"></div>
+          </div>
         </div>
       </div>
+      <p id="status" class="visually-hidden" role="status" aria-live="polite"></p>
     </main>
     <script src="src/app.js"></script>
   </body>

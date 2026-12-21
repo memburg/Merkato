@@ -27,7 +27,7 @@ Single-page web tool used inline while writing or reading Esperanto. Users type 
 - Confirmed: real-time conversion on input, four scripts (Esperanto, Cyrillic, Georgian, X-system), full pairwise conversion, source and target selectable independently.
 - Confirmed constraint: must stay a static, dependency-free page — no accounts, no ads, no build-time framework, hostable anywhere. Build compiles CoffeeScript (`src/app.coffee` → `src/app.js`); the shipped page runs plain JS.
 - Undecided: UI language and localization. The interface is currently English only.
-- Undecided: accuracy expectations for Georgian input, which currently maps only lowercase letters back to Esperanto.
+- Confirmed: Georgian uses sound-aligned transliteration with case-preserving Mkhedruli lowercase and Mtavruli uppercase round trips.
 
 ## Brand Commitments
 

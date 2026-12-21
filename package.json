@@ -4,8 +4,8 @@
   "description": "A multi-alphabet esperanto converter",
   "main": "src/app.js",
   "scripts": {
-    "build": "coffeescript -c -o src src/app.coffee",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "coffee -c -o src src/app.coffee",
+    "test": "node test.js"
   },
   "devDependencies": {
     "coffeescript": "^2.7.1"
