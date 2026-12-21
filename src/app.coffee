@@ -58,7 +58,7 @@ convertText = (source, target, text) ->
 
 listen = ->
     if sourceText.value == ''
-        resultText.value = 'Jot something down'
+        resultText.value = ''
     else
         resultText.value = convertText(sourceOption.value, resultOption.value, sourceText.value)
 

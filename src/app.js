@@ -85,7 +85,7 @@
 
   listen = function() {
     if (sourceText.value === '') {
-      return resultText.value = 'Jot something down';
+      return resultText.value = '';
     } else {
       return resultText.value = convertText(sourceOption.value, resultOption.value, sourceText.value);
     }
